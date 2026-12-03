@@ -26,7 +26,15 @@ button.onclick = getSum;
  */
 function getSum(){
     let val = parseInt(input.value);
+    let sum = 0;
+
+    for (let i = 0; i < val; i++) {
+        sum += i;
+    }
+
+    result.innerText = sum;
 }
+
 
 
 /* OPTIONAL PRACTICE: If you want more practice later, try using console.log(customInput) to print the values of each
